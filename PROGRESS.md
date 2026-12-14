@@ -11,8 +11,8 @@
 
 ## 🚧 ĐANG THỰC HIỆN (TUẦN 2 - NGÀY 3)
 - **`backend/src/controllers/taskController.ts`:**
-  - [x] `VALID_TYPES`, `VALID_COLUMNS`, `getParamId`, `getTasks` *(cần sửa typo `"Strory"` ➔ `"Story"`)*
-  - [ ] `getTaskById`, `createTask`, `updateTask`, `deleteTask`
+  - [x] `VALID_TYPES`, `VALID_COLUMNS`, `getParamId`, `getTasks`, `getTaskById`, `createTask`
+  - [ ] `updateTask`, `deleteTask`
 
 ## 📅 KẾ HOẠCH TIẾP THEO
 1. Hoàn thiện 4 hàm còn lại trong `taskController.ts` với Defensive Coding & response `{ success, data?, message? }`.
