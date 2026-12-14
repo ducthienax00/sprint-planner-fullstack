@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  # 1. Cơ sở dữ liệu PostgreSQL cho dự án Sprint Planner
+  postgres:
+    image: postgres:16-alpine
+    container_name: sprint_planner_postgres
+    restart: always
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgrespassword
+      POSTGRES_DB: sprint_planner_db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+# 2. Vùng lưu trữ dữ liệu bền vững (sát lề trái, ngang hàng với services)
+volumes:
+  postgres_data:
